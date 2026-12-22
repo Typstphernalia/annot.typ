@@ -1,5 +1,5 @@
 // Annotations for drafting and editing documents together: comments, briefs and suggested edits.
-// Vendored from https://github.com/CarloLucibello/my-typst-utilities: copy it unchanged.
+// Vendored from https://github.com/Typstphernalia/annot.typ: copy it unchanged.
 //
 //   #import "annot.typ": *
 //   #show: annot-setup                  // before the template's show rule
